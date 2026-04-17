@@ -1,0 +1,25 @@
+{
+  "name": "sorted-array-merge-ts",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ARNE-08/sorted-array-merge-ts.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ARNE-08/sorted-array-merge-ts/issues"
+  },
+  "homepage": "https://github.com/ARNE-08/sorted-array-merge-ts#readme",
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "jest": "^30.3.0",
+    "ts-jest": "^29.4.9",
+    "typescript": "^6.0.3"
+  }
+}

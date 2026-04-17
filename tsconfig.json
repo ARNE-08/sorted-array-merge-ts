@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "types": ["jest"],
+    "module": "commonjs",
+    "target": "ES6",
+    "esModuleInterop": true,
+    "strict": true
+  }
+}
